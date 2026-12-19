@@ -1,0 +1,7 @@
+glyphloom-source	1
+line_height	baseline	count
+8	6	3
+codepoint	advance	left	top	file
+U+0020	2	0	0	space.pgm
+U+0041	4	0	5	A.pgm
+U+0067	4	0	4	g.pgm
